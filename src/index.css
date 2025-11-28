@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-mycolor: rgba(68, 12, 56, 1);
+  --font-roboto: "Roboto", sans-serif;
+  --color-avocado: oklch(0.8 0.2 113);
+  --color-avocado-100: oklch(0.25 1 100);
+}
+@utilities {
+  .mt-8 {
+    margin-top: calc(var(--spacing) * 8);
+  }
+}
+.card {
+  width: 140px;
+  height: 60px;
+  border-radius: 12px;
+  border: 1px solid black;
+  corner-shape: bevel;
+  display: flex;
+  padding: calc(var(--spacing) * 2);
+  background-color: color-mix(
+    in oklab,
+    var(--color-avocado) 40%,
+    var(--color-avocado)
+  );
+  background-color: var(--color-avocado-100);
+}
